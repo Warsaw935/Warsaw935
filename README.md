@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi there, I'm Warsaw935 🍕
 
-<!--
-**Warsaw935/Warsaw935** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I break things, then fix them. Data engineer.
 
-Here are some ideas to get you started:
+> Hey! I'm a computer engineering student. Building things with JavaScript. Thai & Bulgarian speaker.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** `JavaScript & Node.js` · `HTML & CSS` · `Java` · `Perl` · `C++` · `Swift`
+
+### Right now
+
+- 📚 Learning C and Rust
+- 🔨 Building a side project that keeps growing
+
+### Off-screen
+
+- Never far from sci-fi novels
+- Trying to keep the plants alive
+
+### A few things about me
+
+- 🎯 Interested in side projects and automation
+- 🌱 Learning Korean and Latvian
